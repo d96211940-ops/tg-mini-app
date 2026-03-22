@@ -1,0 +1,9 @@
+{
+  "name": "telegram-mini-app-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Минимальный пример Telegram Mini App",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
